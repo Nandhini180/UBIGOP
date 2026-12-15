@@ -1,0 +1,1 @@
+describe('UBIGOP dashboard',()=>{it('renders intelligence dashboard',()=>{cy.visit('/');cy.contains('Startup Intelligence');cy.contains('Upload Dataset')});it('navigates to datasets',()=>{cy.visit('/');cy.contains('Datasets').click();cy.contains('Dataset Management')})});
